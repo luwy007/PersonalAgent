@@ -9,6 +9,9 @@ __pycache__/
 venv/
 env/
 
+# docs
+docs/
+
 # ChromaDB 向量数据库（本地生成，不需要提交）
 .chromadb/
 
@@ -18,3 +21,6 @@ env/
 
 # macOS
 .DS_Store
+
+#log
+*.log
